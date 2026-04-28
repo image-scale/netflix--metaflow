@@ -1,0 +1,3 @@
+[MFLOG|0|2026-04-02T10:35:01.355216Z|runtime|87ee8d4c-67d5-43fa-92b7-3b0a96d03fad]✓ Underscore config validated: {'test': 'underscore', 'value': 42}
+[MFLOG|0|2026-04-02T10:35:01.396807Z|runtime|b87a89bf-d49c-4f19-b2f0-272c02169189]✓ Dash config validated: {'test': 'dash', 'value': 99}
+[MFLOG|0|2026-04-02T10:35:01.396942Z|runtime|935a6324-c666-4b4e-be00-f26de586813a]✓ Mixed config validated: {'test': 'mixed', 'value': 123}

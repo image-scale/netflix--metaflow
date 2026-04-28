@@ -1,0 +1,1 @@
+{"flow_id": "ConfigPlainFlow", "run_number": "1775125787194755", "step_name": "end", "task_id": "2", "field_name": "metaflow_version", "type": "metaflow_version", "value": "2.19.22", "tags": ["attempt_id:0"], "user_name": "testuser", "ts_epoch": 1775125788807}

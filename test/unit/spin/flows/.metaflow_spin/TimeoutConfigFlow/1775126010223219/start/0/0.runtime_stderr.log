@@ -1,0 +1,32 @@
+[MFLOG|0|2026-04-02T10:33:33.018261Z|runtime|dc9aedaf-b304-4282-bafb-cc0bc7b2e192]<flow TimeoutConfigFlow step start> failed:
+[MFLOG|0|2026-04-02T10:33:33.021600Z|runtime|e1be5045-a0ee-402e-967c-3622a245ac2d]    @timeout:
+[MFLOG|0|2026-04-02T10:33:33.021658Z|runtime|a45c5ad0-dd12-4e0a-9c55-8c3346722507]    Step start timed out after 0 hours, 0 minutes, 2 seconds
+[MFLOG|0|2026-04-02T10:33:33.021711Z|runtime|35b5b1f8-83eb-4c1c-8fc9-bdc72ac9e417]    Stack when the timeout was raised:
+[MFLOG|0|2026-04-02T10:33:33.021767Z|runtime|648c2e19-f1a9-40e0-8161-da756b3346cf]    >    File "/workspace/metaflow/test/unit/spin/flows/simple_config_flow.py", line 22, in <module>
+[MFLOG|0|2026-04-02T10:33:33.021813Z|runtime|c758c84a-98f6-4860-b6d6-f578ded15554]    >      TimeoutConfigFlow()
+[MFLOG|0|2026-04-02T10:33:33.021858Z|runtime|25b8dcd8-948b-42f3-bdca-9f6d77d222e8]    >    File "/workspace/metaflow/metaflow/flowspec.py", line 316, in __init__
+[MFLOG|0|2026-04-02T10:33:33.021897Z|runtime|26500f20-5282-4022-95e0-f54e2eb99150]    >      cli.main(self)
+[MFLOG|0|2026-04-02T10:33:33.021939Z|runtime|aacc4b2c-f78f-4108-8311-36aa59f57211]    >    File "/workspace/metaflow/metaflow/cli.py", line 727, in main
+[MFLOG|0|2026-04-02T10:33:33.021978Z|runtime|69d0a53b-72f8-4b34-8549-c66521ad331a]    >      start(auto_envvar_prefix="METAFLOW", obj=state)
+[MFLOG|0|2026-04-02T10:33:33.022011Z|runtime|bebce3ae-7a03-4c3e-a21a-920ad8e0ff57]    >    File "/workspace/metaflow/metaflow/_vendor/click/core.py", line 829, in __call__
+[MFLOG|0|2026-04-02T10:33:33.022044Z|runtime|be53a97d-7d3c-42a4-93c2-377a058908d5]    >      return self.main(args, kwargs)
+[MFLOG|0|2026-04-02T10:33:33.022076Z|runtime|9cb72a84-5a40-4d6e-b57f-be6251926cba]    >    File "/workspace/metaflow/metaflow/_vendor/click/core.py", line 782, in main
+[MFLOG|0|2026-04-02T10:33:33.022109Z|runtime|ad997313-5750-4ea9-aa4d-22986c9c42d9]    >      rv = self.invoke(ctx)
+[MFLOG|0|2026-04-02T10:33:33.022142Z|runtime|58f07c48-7960-48dc-8b47-acf8174ed2e5]    >    File "/workspace/metaflow/metaflow/cli_components/utils.py", line 69, in invoke
+[MFLOG|0|2026-04-02T10:33:33.022178Z|runtime|b6b35c7f-550e-4267-89a0-62109d9a53a1]    >      return _process_result(sub_ctx.command.invoke(sub_ctx))
+[MFLOG|0|2026-04-02T10:33:33.022211Z|runtime|1fe71adf-1691-40ae-a80f-11b45fbc53cc]    >    File "/workspace/metaflow/metaflow/_vendor/click/core.py", line 1066, in invoke
+[MFLOG|0|2026-04-02T10:33:33.022245Z|runtime|2bba7e52-fd44-486b-a20a-89df397c77d2]    >      return ctx.invoke(self.callback, ctx.params)
+[MFLOG|0|2026-04-02T10:33:33.058059Z|runtime|aabf3c9e-0b4d-46d9-9628-26e57217776a]    >    File "/workspace/metaflow/metaflow/_vendor/click/core.py", line 610, in invoke
+[MFLOG|0|2026-04-02T10:33:33.058155Z|runtime|41673a0d-6d5f-4e79-8895-9dc1b9038177]    >      return callback(args, kwargs)
+[MFLOG|0|2026-04-02T10:33:33.058188Z|runtime|47fc073b-680b-4847-a19f-2f0f4a7da355]    >    File "/workspace/metaflow/metaflow/_vendor/click/decorators.py", line 21, in new_func
+[MFLOG|0|2026-04-02T10:33:33.058220Z|runtime|00b92916-0988-414a-8951-c5182d4cb652]    >      return f(get_current_context(), args, kwargs)
+[MFLOG|0|2026-04-02T10:33:33.058251Z|runtime|4113d533-21ca-4f1a-8241-cb1c49673c6e]    >    File "/workspace/metaflow/metaflow/cli_components/step_cmd.py", line 322, in spin_step
+[MFLOG|0|2026-04-02T10:33:33.058281Z|runtime|1ceb0799-ad0f-4226-9bed-c779be7c673d]    >      task.run_step(
+[MFLOG|0|2026-04-02T10:33:33.058315Z|runtime|613a5f0c-1d03-4aea-80e8-9dd356a230e5]    >    File "/workspace/metaflow/metaflow/task.py", line 899, in run_step
+[MFLOG|0|2026-04-02T10:33:33.058344Z|runtime|49df7700-034c-4735-b088-62dbec76a85b]    >      self._exec_step_function(step_func, orig_step_func)
+[MFLOG|0|2026-04-02T10:33:33.058374Z|runtime|bbc965cf-2d9d-40e2-9ade-955343fe67c7]    >    File "/workspace/metaflow/metaflow/task.py", line 113, in _exec_step_function
+[MFLOG|0|2026-04-02T10:33:33.058404Z|runtime|d0f884ae-0a2d-49bb-a9dc-15639eec1727]    >      step_function()
+[MFLOG|0|2026-04-02T10:33:33.058433Z|runtime|9d91b066-fee2-45e6-8183-6ee3415303db]    >    File "/workspace/metaflow/test/unit/spin/flows/simple_config_flow.py", line 12, in start
+[MFLOG|0|2026-04-02T10:33:33.058480Z|runtime|fe2d94c4-3f27-4efc-af48-a3e2568fdc8c]    >      time.sleep(5)
+[MFLOG|0|2026-04-02T10:33:33.058514Z|runtime|736c5e3c-0fda-4d68-841c-e6c6920d580a]
+[MFLOG|0|2026-04-02T10:33:33.058785Z|runtime|2c4ed759-8d6b-4972-8dd7-6ebf305ae980]Task failed.

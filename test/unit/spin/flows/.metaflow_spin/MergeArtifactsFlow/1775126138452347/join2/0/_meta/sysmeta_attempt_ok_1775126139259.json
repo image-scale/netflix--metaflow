@@ -1,0 +1,1 @@
+{"flow_id": "MergeArtifactsFlow", "run_number": "1775126138452347", "step_name": "join2", "task_id": "0", "field_name": "attempt_ok", "type": "internal_attempt_status", "value": "True", "tags": ["attempt_id:0"], "user_name": "testuser", "ts_epoch": 1775126139259}

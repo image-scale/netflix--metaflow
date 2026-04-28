@@ -1,0 +1,13 @@
+[MFLOG|0|2026-04-02T10:35:16.776730Z|runtime|4750e8a5-29c9-464e-8575-599b450b4c5f]DerivedConfigMutator: Searching for config 'runtime_config'
+[MFLOG|0|2026-04-02T10:35:16.776902Z|runtime|dc36cba1-96dd-4675-99d0-3c86c2716cf7]Found config 'runtime_config' with value: {'features': ['logging', 'metrics'], 'worker_count': 16}
+[MFLOG|0|2026-04-02T10:35:16.797639Z|runtime|b53275b9-d092-498f-aeb3-42d9f7256db7]Injecting feature parameters: ['logging', 'metrics']
+[MFLOG|0|2026-04-02T10:35:16.797800Z|runtime|6c73c493-22dc-4c0a-a59a-1c3a8cdaf26f]Injecting worker_count parameter: 16
+[MFLOG|0|2026-04-02T10:35:16.797861Z|runtime|1584c5e0-577b-454e-86e6-8e65ff3e6bf4]Starting MutatorWithDerivedConfigFlow
+[MFLOG|0|2026-04-02T10:35:16.797905Z|runtime|7420b90d-48c4-4930-ac1a-fe6096dbb90a]base_param: base_value
+[MFLOG|0|2026-04-02T10:35:16.797954Z|runtime|840d4690-9f4e-4b09-9966-d64ff1b813cd]middle_param: 200
+[MFLOG|0|2026-04-02T10:35:16.798008Z|runtime|f6c88f6b-c3c8-40b4-bb3d-674def1117af]final_param: 999
+[MFLOG|0|2026-04-02T10:35:16.798111Z|runtime|8a4d5cb6-d2aa-4f88-8e89-ed057976c1ce]middle_config: {'env': 'staging'}
+[MFLOG|0|2026-04-02T10:35:16.798157Z|runtime|75799db5-beb6-4e63-bb07-ecb8430799ec]runtime_config: {'features': ['logging', 'metrics'], 'worker_count': 16}
+[MFLOG|0|2026-04-02T10:35:16.798202Z|runtime|269d522c-d7ef-45a3-b046-3c86006911e7]feature_logging (injected): True
+[MFLOG|0|2026-04-02T10:35:16.798284Z|runtime|de39bd2f-4410-4cc4-b885-bf273698f128]feature_metrics (injected): True
+[MFLOG|0|2026-04-02T10:35:16.798370Z|runtime|23712595-4e76-4408-8260-75c20e09acad]worker_count (injected): 16

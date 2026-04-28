@@ -1,0 +1,5 @@
+[MFLOG|0|2026-04-02T10:29:47.991632Z|runtime|e68677e9-2e3f-4d4a-9547-e6d8e51c3784]✓ Plain string validated: {"raw": "string", "number": 123} (type: str)
+[MFLOG|0|2026-04-02T10:29:47.991814Z|runtime|849fce89-cbc6-433c-8acb-a68c6e0892f3]✓ Plain list validated: ['apple', 'banana', 'cherry', 'date'] (type: list)
+[MFLOG|0|2026-04-02T10:29:47.991905Z|runtime|af701558-78dc-4f65-b06d-a75cf162d0c3]✓ Plain tuple validated: ('test_tuple', 42, True) (type: tuple)
+[MFLOG|0|2026-04-02T10:29:47.991971Z|runtime|acf10b23-2540-4028-8d2c-b442aba7d376]✓ Plain None config validated
+[MFLOG|0|2026-04-02T10:29:47.992024Z|runtime|8ec0aa74-767d-498f-8372-8599e8a89594]✓ Non-plain None config validated

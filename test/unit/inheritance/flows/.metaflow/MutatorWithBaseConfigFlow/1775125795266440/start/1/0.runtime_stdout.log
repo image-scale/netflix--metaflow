@@ -1,0 +1,11 @@
+[MFLOG|0|2026-04-02T10:29:56.053400Z|runtime|0a2b680c-bb13-4683-a23f-55053319269d]ConfigBasedMutator: Looking for config 'mutator_config'
+[MFLOG|0|2026-04-02T10:29:56.074136Z|runtime|b2e2227e-dfea-4d88-8970-a78ce032ca45]Found config: mutator_config with value {'param_to_inject': 'dynamic_param', 'default_value': 777, 'inject_count': 42}
+[MFLOG|0|2026-04-02T10:29:56.074288Z|runtime|9b66ca9b-b425-4211-8d42-971c61458b52]Injecting parameter: dynamic_param with default 777
+[MFLOG|0|2026-04-02T10:29:56.074351Z|runtime|0feaeaa7-6345-4bfe-a4d8-7d00b0b980a5]Injecting count parameter with value 42
+[MFLOG|0|2026-04-02T10:29:56.074405Z|runtime|3b6212e3-76fd-4f4b-80b4-b068f8a651cb]Starting MutatorWithBaseConfigFlow
+[MFLOG|0|2026-04-02T10:29:56.074507Z|runtime|c8b57b9c-1af3-4ce1-93a7-4b71f575ca6e]base_param: base
+[MFLOG|0|2026-04-02T10:29:56.074562Z|runtime|345e024a-37f9-4d0c-8ffb-abd50acf37f7]middle_param: 100
+[MFLOG|0|2026-04-02T10:29:56.074611Z|runtime|3ea8bca5-df50-4542-9f37-195037d60f3b]final_param: 50
+[MFLOG|0|2026-04-02T10:29:56.074662Z|runtime|542d0152-6639-47a9-8b82-895e7280b756]mutator_config: {'param_to_inject': 'dynamic_param', 'default_value': 777, 'inject_count': 42}
+[MFLOG|0|2026-04-02T10:29:56.074727Z|runtime|4fdb091c-78e3-4d59-8720-3dbba3eddde3]dynamic_param (injected): 777
+[MFLOG|0|2026-04-02T10:29:56.074768Z|runtime|7304ee44-f81d-45cc-be79-03d9d0881e2a]injected_count (injected): 42

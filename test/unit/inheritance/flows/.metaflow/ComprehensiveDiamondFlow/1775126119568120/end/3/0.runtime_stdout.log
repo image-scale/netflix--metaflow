@@ -1,0 +1,4 @@
+[MFLOG|0|2026-04-02T10:35:22.126682Z|runtime|3c304995-eb4f-441f-82da-e1bc4c6c2a08]Final result: 250.0
+[MFLOG|0|2026-04-02T10:35:22.169208Z|runtime|d667be35-0607-46eb-8cb4-06d3c23f1fee]Final param: complete
+[MFLOG|0|2026-04-02T10:35:22.169309Z|runtime|7287ec6c-6442-45a7-84fc-d9916a9520f2]Pathspec: ComprehensiveDiamondFlow/1775126119568120/end/3
+[MFLOG|0|2026-04-02T10:35:22.169347Z|runtime|a2d273df-b1a6-4164-8a30-1ba03d05afe5]ComprehensiveDiamondFlow completed successfully

@@ -1,0 +1,1 @@
+{"flow_id": "MergeArtifactsFlow", "run_number": "1775126148483491", "step_name": "join", "task_id": "0", "field_name": "metaflow_version", "type": "metaflow_version", "value": "2.19.22", "tags": ["attempt_id:0"], "user_name": "testuser", "ts_epoch": 1775126148491}

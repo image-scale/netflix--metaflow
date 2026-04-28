@@ -1,0 +1,1 @@
+{"flow_id": "MergeArtifactsFlow", "run_number": "1775126138452347", "step_name": "join2", "task_id": "0", "field_name": "ds-root", "type": "ds-root", "value": "/workspace/metaflow/test/unit/spin/flows/.metaflow_spin", "tags": ["attempt_id:0"], "user_name": "testuser", "ts_epoch": 1775126139257}

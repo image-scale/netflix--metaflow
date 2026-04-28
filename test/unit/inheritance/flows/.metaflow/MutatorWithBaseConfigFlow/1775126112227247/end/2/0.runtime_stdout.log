@@ -1,0 +1,7 @@
+[MFLOG|0|2026-04-02T10:35:13.839011Z|runtime|9903d08d-92a2-4ece-8d80-99de0174b0b0]ConfigBasedMutator: Looking for config 'mutator_config'
+[MFLOG|0|2026-04-02T10:35:13.839173Z|runtime|8f0845f9-2bea-4b88-92f4-e888a224fb8e]Found config: mutator_config with value {'param_to_inject': 'dynamic_param', 'default_value': 777, 'inject_count': 42}
+[MFLOG|0|2026-04-02T10:35:13.839224Z|runtime|d73c46eb-7962-4f54-a565-bed64e606383]Injecting parameter: dynamic_param with default 777
+[MFLOG|0|2026-04-02T10:35:13.839273Z|runtime|f00d7ec8-637e-41b1-87e1-c0ab83eae3a1]Injecting count parameter with value 42
+[MFLOG|0|2026-04-02T10:35:13.859925Z|runtime|66315cf0-9dd0-41fd-8862-381ed0b18f30]Computation result: 919
+[MFLOG|0|2026-04-02T10:35:13.901039Z|runtime|471d03f7-3185-411a-a114-49e5317a9f98]Pathspec: MutatorWithBaseConfigFlow/1775126112227247/end/2
+[MFLOG|0|2026-04-02T10:35:13.901151Z|runtime|80d5be0e-da14-4750-b711-6e98e402ed46]MutatorWithBaseConfigFlow completed successfully
