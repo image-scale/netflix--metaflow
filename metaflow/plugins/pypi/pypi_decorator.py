@@ -2,13 +2,28 @@
 
 
 class PyPIStepDecorator:
-    """Step decorator for PyPI packages"""
+    """Step decorator for PyPI packages.
+
+    Tracks which attributes were user-defined vs. using defaults.
+    """
 
     def __init__(self, attributes=None):
-        raise NotImplementedError
+        """Initialize decorator with attributes."""
+        self.attributes = attributes or {}
+        self._user_defined_attrs = set()
 
     def init(self):
-        raise NotImplementedError
+        """Initialize the decorator, tracking user-defined attributes."""
+        # Track which attributes were provided by the user
+        self._user_defined_attrs = set(self.attributes.keys())
 
     def is_attribute_user_defined(self, attr):
-        raise NotImplementedError
+        """Check if an attribute was user-defined.
+
+        Args:
+            attr: Attribute name to check
+
+        Returns:
+            True if the attribute was provided by the user, False otherwise
+        """
+        return attr in self._user_defined_attrs
